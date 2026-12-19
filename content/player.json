@@ -1,5 +1,7 @@
 {
   "site": {
+    "url": "",
+    "shareImage": "",
     "accentColor": "#C9993A",
     "backgroundColor": "#0D1B2A",
     "seasonLabel": "2026-27"
@@ -9,8 +11,9 @@
     "lastName": "Reyes",
     "number": "31",
     "position": "Goalie",
-    "nickname": "Rey",
+    "nickname": "JR",
     "team": "Northside Hockey Academy",
+    "teamLogo": "",
     "league": "CSSHL · U17 Prep",
     "gradYear": "2028",
     "birthYear": "2010",
@@ -38,23 +41,28 @@
   ],
   "interview": {
     "title": "The Interview",
+    "youtube": "",
     "length": "9:09"
   },
   "highlights": [
     {
       "title": "Season highlights",
+      "youtube": "",
       "length": "2:48"
     },
     {
       "title": "Breakaway saves",
+      "youtube": "",
       "length": "1:14"
     },
     {
       "title": "Puck handling",
+      "youtube": "",
       "length": "1:36"
     },
     {
       "title": "Full game vs. Westwood",
+      "youtube": "",
       "length": "58:12"
     }
   ],
@@ -109,6 +117,7 @@
     ]
   },
   "schedule": {
+    "fullScheduleUrl": "",
     "games": [
       {
         "date": "2027-01-09",
@@ -167,7 +176,8 @@
     "school": "Northside Collegiate",
     "gpa": "3.8 / 4.0",
     "gradYear": "2028",
-    "notes": "Honour roll 2025, 2026. Interested in kinesiology."
+    "notes": "Honour roll 2025, 2026. Interested in kinesiology.",
+    "transcriptUrl": ""
   },
   "awards": [
     "Provincial U15 AAA champion (2026)",
@@ -193,28 +203,36 @@
       "name": "Alex Martin",
       "role": "Head Coach, Northside U17 Prep",
       "years": "2026 - Present",
-      "bio": "Former NCAA Division I defenceman with ten years of coaching experience at the prep and junior levels."
+      "bio": "Former NCAA Division I defenceman with ten years of coaching experience at the prep and junior levels.",
+      "email": "",
+      "phone": ""
     },
     {
       "name": "Sam Ortiz",
       "role": "Goaltending Coach",
       "years": "2019 - Present",
-      "bio": "Has coached goaltenders across Calgary for over 15 years, from minor hockey to junior and college."
+      "bio": "Has coached goaltenders across Calgary for over 15 years, from minor hockey to junior and college.",
+      "email": "",
+      "phone": ""
     }
   ],
   "contact": {
     "headline": "Get in touch",
     "message": "Coaches and scouts: send a message and a parent will reply within 24 hours.",
     "email": "family@example.com",
+    "formEndpoint": "",
     "socials": [
       {
-        "label": "Instagram"
+        "label": "Instagram",
+        "url": ""
       },
       {
-        "label": "X"
+        "label": "X",
+        "url": ""
       },
       {
-        "label": "Elite Prospects"
+        "label": "Elite Prospects",
+        "url": ""
       }
     ]
   }

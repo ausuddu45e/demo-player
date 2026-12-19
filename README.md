@@ -4,6 +4,7 @@ One page, one content file. Every player's site is a copy of this folder with a 
 
 ```
 index.html            the design (you rarely touch this)
+build.js              fills in link-preview tags from player.json on each deploy
 content/player.json   ALL the player's info: name, stats, videos, schedule, bio, coaches…
 images/               photos (hero portrait, gallery, team logo, share image)
 .pages.yml            turns player.json into a simple web form (Pages CMS)
@@ -29,11 +30,11 @@ Sections with no content hide themselves (no stats? the Stats tab disappears). P
    **Domain — Option B, the player's own .com:** Cloudflare dashboard → **Domain Registration → Register Domains** → search `firstnamelastname.com` → buy (around US$10.50/yr, same price at renewal; WHOIS privacy included).
    - Name taken? Try `firstnamelastname31.com`, `firstnamelastnamehockey.com`, or `.ca`.
 3. **Host it:** Cloudflare → **Workers & Pages → Create → Pages → Connect to Git** → choose the new repo.
-   - Framework preset: **None**. Build command: *(leave empty)*. Output directory: `/`.
+   - Framework preset: **None**. Build command: `node build.js`. Build output directory: *(leave empty)*.
    - You get a free address like `jordanreyes-site.pages.dev` immediately.
 4. **Attach the domain:** in the Pages project → **Custom domains → Set up a domain** → type the domain (add both `name.com` and `www.name.com`). Because the domain is on Cloudflare, DNS and HTTPS are automatic.
 5. **Fill in the content:** go to **app.pagescms.org**, sign in with GitHub, pick the repo. You'll see a form with every section. Upload photos, paste YouTube links, type stats, hit **Save**. The site updates about a minute later.
-6. **Edit the 4 lines at the top of `index.html`** (title, description, og:title, og:description) and upload a 1200×630 `images/share.jpg`. That's what shows when the link is texted or posted to social media.
+6. **Link previews are automatic.** In the form's first section, fill in **Site address** (e.g. `https://jordanreyes.s-45.ca`). On every save, `build.js` writes the player's name, team and photo into the page so texted or posted links show the right player. Use a JPEG hero photo, or add a 1200×630 JPEG as **Link preview picture**. SVG pictures don't show in previews.
 
 ## Giving the family edit access
 
