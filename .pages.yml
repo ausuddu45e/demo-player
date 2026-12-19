@@ -12,10 +12,12 @@ content:
     path: content/player.json
     fields:
       - name: site
-        label: Colours & season
+        label: Site address, link preview & colours
         type: object
         fields:
-          - { name: accentColor, label: "Accent colour (hex, e.g. #E8B04B)", type: string }
+          - { name: url, label: "Site address (e.g. https://jordanreyes.s-45.ca)", type: string }
+          - { name: shareImage, label: "Link preview picture (JPEG, 1200×630, optional; else the hero photo)", type: image }
+          - { name: accentColor, label: "Accent colour (hex, S-45 gold is #C9993A)", type: string }
           - { name: backgroundColor, label: "Background colour (hex)", type: string }
           - { name: seasonLabel, label: "Current season (e.g. 2026-27)", type: string }
 
